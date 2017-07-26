@@ -64,3 +64,27 @@ git commit --amend -m "commit message"
 
 #### Switched to the branch 
 `git branch <branch_name> //file available -> only belongs to current branch`
+
+#### Merge branch into master
+
+merge bring one branch changes into another. Follow below command to merge 
+
+```
+git checkout master
+git merge <branch_name>
+```
+
+#### There are two types of Merge
+#### There are two types of Merge
+```
+Fast-forward	: updates are available only in one branch only	
+Recursive 	: changes we made in both branch, need commit message
+```
+Its good to use **git pull** command before **git push**. Git will not allow to pull until you push others commit from remote
+
+When you are done with branch you can safely remove it with below command
+
+```
+git branch -d <branch_name> //delete the local branch
+git push origin :<branchname> //delete the remote branch
+```
