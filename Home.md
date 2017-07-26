@@ -85,6 +85,17 @@ Its good to use **git pull** command before **git push**. Git will not allow to 
 When you are done with branch you can safely remove it with below command
 
 ```
-git branch -d <branch_name> //delete the local branch
+git branch -d <branch_name>   //delete the local branch
 git push origin :<branchname> //delete the remote branch
 ```
+#### Understand “git pull” command
+1.Fetch(or Sync) our local repository with the remote one.
+2.Merge the origin/master with master
+
+Create a new commit for the merge, if local and remote branch contain different comment.
+
+#### Merge conflict
+
+There will be merge conflict, if same file is updated from other user and you are trying to pull
+
+For example. readme.txt file is updated on remote as well as in local comments and you use git pull command to get the content form remote branch. then Github will suggest you to edit file manually to fix the conflict on that file
