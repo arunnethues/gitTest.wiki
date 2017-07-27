@@ -80,7 +80,7 @@ git merge <branch_name>
 Fast-forward	: updates are available only in one branch only	
 Recursive 	: changes we made in both branch, need commit message
 ```
-Its good to use **git pull** command before **git push**. Git will not allow to pull until you push others commit from remote
+Its good to use **git pull** command before **git push**. Git will not allow to **push** until you **pull** others commit from remote
 
 When you are done with branch you can safely remove it with below command
 
