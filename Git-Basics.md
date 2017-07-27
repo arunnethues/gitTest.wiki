@@ -89,8 +89,8 @@ git branch -d <branch_name>   //delete the local branch
 git push origin :<branchname> //delete the remote branch
 ```
 #### Understand “git pull” command
-1.Fetch(or Sync) our local repository with the remote one.
-2.Merge the origin/master with master
+1. Fetch(or Sync) our local repository with the remote one.
+2. Merge the origin/master with master
 
 Create a new commit for the merge, if local and remote branch contain different comment.
 
@@ -98,7 +98,7 @@ Create a new commit for the merge, if local and remote branch contain different 
 
 There will be merge conflict, if same file is updated from other user and you are trying to pull
 
-For example. readme.txt file is updated on remote as well as in local comments and you use git pull command to get the content form remote branch. then Github will suggest you to edit file manually to fix the conflict on that file
+For example: readme.txt file is updated on remote as well as in local comments and you use git pull command to get the content form remote branch then Github will suggest you to edit file manually to fix the conflict on that file
 
 For example file contain : 
 ```
@@ -127,14 +127,14 @@ git fetch  	 //sync local repository
 git rebase  // move your commit just above commits on remote
 ```
 
-Use you get file conflict issue after run above command, run below command
+If you get file conflict issue after run above command, edit file manually to fix the conflict and run below command
 
 `git rebase --continue`
 
 #### Stashing
 Temporary save your file when you checkout to the other branch without commit.
  
-####Save modified files and restore last commit
+#### Save modified files and restore last commit
 ```
 git stash save 	// only move track files
 git stash save --include-untracked //include all files tracked or non-tracked 
