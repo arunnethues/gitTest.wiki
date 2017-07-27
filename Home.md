@@ -130,3 +130,35 @@ git rebase  // move your commit just above commits on remote
 Use you get file conflict issue after run above command, run below command
 
 `git rebase --continue`
+
+#### Stashing
+Temporary save your file when you checkout to the other branch without commit.
+ 
+####Save modified files and restore last commit
+```
+git stash save 	// only move track files
+git stash save --include-untracked //include all files tracked or non-tracked 
+```
+
+`git stash apply 	//bring stashed files back`
+
+Stash is stack, it store the data in stack
+
+#### To view the list of stash
+
+`git stash list`
+
+##### Output
+```
+stash@{0}: WIP on master: 8e5ec59 commit-when-save
+stash@{1}: WIP on master: 8e5ec59 commit-when-save
+```
+
+#### To apply particular stash
+`git stash apply stash@{1}`
+
+#### Discard stash
+`git stash drop`
+
+#### To apply and drop together
+`git stash pop`
