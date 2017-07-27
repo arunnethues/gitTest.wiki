@@ -76,7 +76,6 @@ git merge <branch_name>
 ```
 
 #### There are two types of Merge
-#### There are two types of Merge
 ```
 Fast-forward	: updates are available only in one branch only	
 Recursive 	: changes we made in both branch, need commit message
