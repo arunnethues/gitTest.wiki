@@ -113,3 +113,20 @@ use below command after fixing the conflict
 
 `git commit -a`
 and github will ask you to add commit after you edit file and fix conflict
+
+#### Rebase
+
+Merge commits are bad, there will be useless extra merge commits, when users are working on same branch
+
+For example comment log  will display “Merge branch 'master' of https://github.com/<repo_link>”
+
+Use below command rather than “git pull” if more than one user are working on same branch
+
+```
+git fetch  	 //sync local repository 
+git rebase  // move your commit just above commits on remote
+```
+
+Use you get file conflict issue after run above command, run below command
+
+`git rebase --continue`
