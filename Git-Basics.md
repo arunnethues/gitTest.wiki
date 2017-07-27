@@ -1,3 +1,4 @@
+### Git Basics
 #### Git Work Flow
 1. User creates file.
 2. Add file to staging area.
