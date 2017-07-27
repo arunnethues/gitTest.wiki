@@ -99,3 +99,17 @@ Create a new commit for the merge, if local and remote branch contain different 
 There will be merge conflict, if same file is updated from other user and you are trying to pull
 
 For example. readme.txt file is updated on remote as well as in local comments and you use git pull command to get the content form remote branch. then Github will suggest you to edit file manually to fix the conflict on that file
+
+For example file contain : 
+```
+<<<<<<< HEAD
+Our local version
+========
+Remote Version
+>>>>>>>43443434444f44eeesfdss5s555fs5fd5s	
+```
+
+use below command after fixing the conflict
+
+`git commit -a`
+and github will ask you to add commit after you edit file and fix conflict
